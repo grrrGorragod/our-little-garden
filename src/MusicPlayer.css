@@ -1,0 +1,62 @@
+.music-player {
+  position: fixed;
+  right: 18px;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  z-index: 10;
+}
+
+.music-button {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border: 2px solid var(--border);
+  border-radius: 50%;
+  background: var(--cream);
+  box-shadow: var(--shadow);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    border-color 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.music-button:hover {
+  border-color: var(--pink-strong);
+  transform: translateY(-2px);
+}
+
+.music-button:focus-visible {
+  outline: 3px solid var(--pink-strong);
+  outline-offset: 3px;
+}
+
+.music-button.is-playing {
+  border-color: var(--pink-strong);
+  background: var(--pink);
+}
+
+.music-button.is-playing span {
+  animation: music-bob 2.4s ease-in-out infinite;
+}
+
+@keyframes music-bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-6deg);
+  }
+  50% {
+    transform: translateY(-3px) rotate(6deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .music-button,
+  .music-button.is-playing span {
+    animation: none;
+    transition: none;
+  }
+}

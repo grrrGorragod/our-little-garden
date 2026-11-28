@@ -758,7 +758,7 @@ const flowerCount = flowers.filter((flower) =>
 
       <section className="welcome-section" id="home">
         <p className="eyebrow">A LITTLE GARDEN FOR SOMEONE SPECIAL</p>
-        <h1>สวนดอกไม้ให้หยิน</h1>
+        <h1>สวนดอกไม้ให้อินนี่</h1>
         <p className="welcome-description">
           จะมีดอกไม้ให้ทุกวันครับ
         </p>
@@ -771,7 +771,7 @@ const flowerCount = flowers.filter((flower) =>
         <div className="garden-heading">
           <div>
             <span className="section-kicker">OUR SHARED DREAM</span>
-            <h2>พื้นที่ของเบ้บหยิน</h2>
+            <h2>พื้นที่ของเด็กอินนี่</h2>
           </div>
 
           <span className="garden-status">
@@ -826,9 +826,9 @@ const flowerCount = flowers.filter((flower) =>
 
         <div className="gift-copy">
           <p className="eyebrow">A LITTLE GIFT FOR YOU</p>
-          <h2>ดอกไม้สำหรับเธอ</h2>
+          <h2>ดอกไม้สำหรับเด็กอ้วน</h2>
           <p>
-            วันนี้อยากให้ดอกไม้เธออีกหนึ่งดอก
+            วันนี้อยากให้ดอกไม้เด็กอีกหนึ่งดอก
             ให้สวนค่อยๆโตไปครับ
           </p>
         </div>
@@ -895,7 +895,7 @@ const flowerCount = flowers.filter((flower) =>
 
             <div className="letter-stamp">💌</div>
             <p className="eyebrow">A LETTER JUST FOR YOU</p>
-            <h2 id="letter-title">ถึงเธอคนพิเศษ ♡</h2>
+            <h2 id="letter-title">ถึงเด็กอ้วน ♡</h2>
 
             <div className="letter-flower">
               {LETTER_FLOWER_INFO[dailyLetter.flowerType].emoji}
@@ -912,7 +912,7 @@ const flowerCount = flowers.filter((flower) =>
             </p>
 
             <p className="letter-signature">
-              แปลงดอกไม้ให้หยิน <span>♡</span>
+              แปลงดอกไม้ให้อินนี่ <span>♡</span>
             </p>
 
             <button

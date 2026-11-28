@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import './App.css'
-import MusicPlayer from './MusicPlayer.tsx'
 
 type FlowerType =
   | 'tulip'
@@ -741,8 +740,6 @@ const flowerCount = flowers.filter((flower) =>
 
   return (
     <main className="app-shell">
-      <MusicPlayer />
-
       <header className="topbar">
         <a className="brand" href="#home" aria-label="Our Little Garden">
           <span className="brand-flower">✿</span>
